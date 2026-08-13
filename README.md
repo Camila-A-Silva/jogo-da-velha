@@ -33,4 +33,4 @@ Certifique-se de ter o [Node.js](https://nodejs.org/) instalado em seu computado
 
 1. **Clonar o repositório:**
    ```bash
-   git clone (https://github.com/Camila-A-Silva/jogo-da-velha.git)
+   git clone https://github.com/Camila-A-Silva/jogo-da-velha.git
